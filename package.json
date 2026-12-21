@@ -12,6 +12,6 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "firebase-tools": "~15.39.0"
+    "firebase-tools": "~15.40.0"
   }
 }
